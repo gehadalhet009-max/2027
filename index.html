@@ -1110,7 +1110,7 @@
   </style>
 </head>
 <body>
-  <audio id="bg-music" src="./Love.mp3" loop preload="auto" playsinline></audio>
+  <audio id="bg-music" src="./Love.mp3" preload="auto" playsinline></audio>
   <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
   <div class="ambient-vignette" aria-hidden="true"></div>
   <div class="ambient-grain" aria-hidden="true"></div>
@@ -2699,14 +2699,14 @@
           p.then(() => {
             musicStarted = true;
             // دخول تدريجي ناعم من 0% إلى 100% خلال 4.5 ثوانٍ
-            fadeMusicTo(1.0, 4500);
+            fadeMusicTo(0.6, 6500);
           }).catch(() => {
             // إذا منع المتصفح التشغيل التلقائي قبل اللمس، يبدأ تلقائياً عند أول لمسة للشاشة
             musicStarted = false;
           });
         } else {
           musicStarted = true;
-          fadeMusicTo(1.0, 4500);
+          fadeMusicTo(0.6, 6500);
         }
       }
 
